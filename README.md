@@ -2,6 +2,8 @@
 
 A simple expense tracker built with **HTML, CSS and React**. Add expenses, filter them, and see where your money goes. Data is saved in your browser, so it stays after a refresh. There is no build step or installation.
 
+[**View Live Demo**](https://jayanshisinha-ui.github.io/Expense-Tracker/)
+
 ## Features
 
 - Add an expense with title, amount, category and date (with validation)
